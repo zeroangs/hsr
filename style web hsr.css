@@ -1,0 +1,311 @@
+*{
+   box-sizing: border-box;
+}
+
+/*  Mengatur body  */
+body {
+   font-family: Arial;
+   margin: 0;
+   background: #000000;
+}
+
+/*  Desain Container  */
+.container{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;   
+}
+
+/* Login Box */
+.login-box{
+   margin-top: 150px;
+   flex-basis: 400px;
+   background: #fff;
+   padding: 20px;
+}
+
+/* Judul Login */
+.login-box h2{
+   border-bottom: 1px solid #ccc;
+   color: #555;
+   text-align: center;
+   padding-bottom: 20px;
+   margin: 0 0 20px;
+}
+
+/* Form */
+input, select{
+   width: 100%;
+    padding: 15px 20px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+}
+input[type=submit] {
+    background-color: #038ade;
+    border: none;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Layout */
+header{
+   background: #015f99;
+   color: #fff;
+   font-size: 20px
+}
+aside{
+   flex: 20%;
+   background: #222;
+}
+section.main{
+   flex: 80%;
+   background: #fff;
+   min-height: 530px;
+   padding: 15px 20px;
+}
+footer{
+   background: #ccc;
+   color: #555;
+   padding: 20px;
+   text-align: center;
+}
+@media (max-width: 700px) {
+  .container {   
+      flex-direction: column;
+  }
+}
+
+/* Navigasi */
+.menu{
+   display: flex;
+   flex-direction: row;
+}
+.menu li{
+   display: flex;
+   flex-direction: row;
+}
+.menu a{
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   list-style: none;
+   padding: 10px 10px;
+   color: #fff;
+   text-decoration: none;
+}
+.menu a:hover
+   
+
+/* Halaman tabel */
+.judul{
+   color: #555;
+   border-bottom: 1px solid #ccc;
+   padding-bottom: 15px;
+}
+.table{
+   width: 100%;
+   margin-top: 20px;
+   border-collapse: collapse;
+}
+.table th, .table td{
+   border: 1px solid #ccc;
+   padding: 10px;
+}
+.table th{
+   background: #eee;
+}
+
+.tombol{
+   display: inline-block;
+   max-width: 150px;
+   padding: 15px 30px;
+   color: #fff;
+   text-decoration: none;
+   background: #038ade;
+   cursor: pointer;
+}
+.tombol.edit, .tombol.hapus{
+   padding: 10px 15px;
+   font-size: 12px;
+}
+.tombol.hapus{ 
+   background: #fc4c4c; 
+}
+
+
+/* Halaman Form */
+.form-group{
+   clear: both;
+}
+.form-group label{
+   display: block;
+   padding: 15px 0;
+   float: left;
+   width: 30%;
+   font-weight: bold;
+}
+.form-group .input{
+   display: block;
+   width: 50%;
+   float: left;
+}
+input[type=radio]{ 
+   width: 50px
+}
+.tombol.simpan{ 
+   background: #038ade; 
+}
+.tombol.reset{ 
+   background: #fb8307; 
+}
+@media (max-width: 700px) {
+  .form-group label, .form-group .input {   
+      width: 100%;
+  }
+}
+section.juduldlogo { 
+   padding: 40px 20px;
+   font-size: 40px
+}
+section.homehsr{
+   flex: 80%;
+   min-height: 530px;
+   padding: 15px 20px;
+}
+.latarbelakang1{
+   background-image: url('labak1.webp'); /* Replace with your image path */
+   background-size: cover;
+   background-position: center;
+   height: 100%;
+   color: white;
+   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.wphead{
+   background-image: url('untukhead.webp');
+   background-size: cover;
+   background-position: center;
+   height: 100%;
+   color: white;
+   padding: 5px;
+}
+.infop{
+   position: absolute;
+   right: 375px;
+   top: 235px;
+}
+ ul li {
+   display: inline-block;
+   position: relative;
+ }
+ 
+ ul li a {
+   display: block; 
+   color: #fff;
+   text-decoration: none;
+   text-align: center;
+   font-size: 20px;
+   margin: 4px;
+ }
+ 
+ ul li ul.dropdown {
+   width: 100%;
+   background: #333;
+   position: absolute;
+   display: none;
+   margin: 10px;
+ }
+ 
+ .dropdown li {
+   display: block;
+   position: relative;
+   color: #fff;
+   right: 20px;
+ }
+ 
+ ul li a:hover {
+   background-color: #555;
+ }
+ 
+ ul li:hover ul.dropdown {
+   display: block;
+ }
+.caelus{
+   background-image: url('buatcharae.jpg');
+   background-size: cover;
+   background-position: center;
+   height: 100%;
+   color: white;
+   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.shun{
+   background-image: url('SHUN.jpeg');
+   background-size: cover;
+   background-position: center;
+   height: 100%;
+   color: white;
+   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.celus{
+   background-image: url('caelus.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.maret{
+   background-image: url('march.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.himeko{
+   background-image: url('himeko.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.sepuh{
+   background-image: url('welt.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.danang{
+   background-image: url('dan\ heng.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.kafka{
+   background-image: url('kafka.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.blade{
+   background-image: url('blade.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.Sw{
+   background-image: url('sw.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
+.ff{
+   background-image: url('ff.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex: 80%;
+   min-height: 750px;
+}
